@@ -1,0 +1,14 @@
+Name: 'parse-modules'
+Language: 'C++|0'
+Type: 'Executable'
+Version: 3.0.0
+Defines: [
+	# 'SHOW_TOKENS'
+]
+Dependencies: {
+	Runtime: [
+		'mwasplund|opal@0'
+		'mwasplund|reflex@5'
+		'mwasplund|sml@1'
+	]
+}
