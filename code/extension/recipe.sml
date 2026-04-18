@@ -1,17 +1,14 @@
-Name: 'cpp'
+Name: 'rust'
 Language: 'Wren|0'
-Version: 0.19.2
+Version: 0.1.0
 Dependencies: {
 	Runtime: [
-		'soup|cpp-compiler@0'
-		'soup|cpp-compiler-clang@0'
-		'soup|cpp-compiler-gcc@0'
-		'soup|cpp-compiler-msvc@0'
+		'soup|rust-compiler@0'
+		'soup|rust-compiler-rust@0'
 		'soup|build-utils@0'
 	]
 	Tool: [
 		'[C++]mwasplund|copy@1'
 		'[C++]mwasplund|mkdir@1'
-		'[C++]mwasplund|parse-modules@3'
 	]
 }
